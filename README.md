@@ -1,5 +1,7 @@
 # Plant Species & Disease Detector (CNN)
 
+🌿 **[Try the live app](https://plant-species-disease-detector-vyajcse6bjtftuh52e8q9k.streamlit.app/)**
+
 Classifies leaf photos into **plant species + disease/health status** in one
 model, trained on the PlantVillage dataset (class folders like
 `Tomato___Early_blight`, `Apple___healthy`).
